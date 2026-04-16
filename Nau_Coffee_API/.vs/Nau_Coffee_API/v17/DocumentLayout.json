@@ -1,0 +1,1134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nau_Coffee_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\nguoidungcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\luongduongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\luongduongcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\toppingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\toppingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\sanphamchitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\sanphamchitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\sizecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\sizecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\services\\donhangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:services\\donhangservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\services\\paypalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:services\\paypalservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\services\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:services\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\chinhanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\chinhanhcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb/True/SqlTable/dbo.NguoiDung.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb/True/SqlTable/dbo.SanPham.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\danhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\danhmuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\bantincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\bantincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.NguoiDung.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.Topping.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.LuongDuong.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.Size.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.SanPham.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.GioHang.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\luongduong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\luongduong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\nguoidung.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\size.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.ChiNhanh.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\nau_coffee_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:nau_coffee_api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\swagger\\addfileuploadoperationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:swagger\\addfileuploadoperationfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\chinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\chinhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.ChiNhanh.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.BanTin.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\donhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\donhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\chitietdonhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\chitietdonhangtopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\chitietdonhangtopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\bantin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\bantin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\sanphamdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\sanphamdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\giohangcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\giohangcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\donhangcheckoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\donhangcheckoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\chitietsanphamcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\chitietsanphamcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\addtocartrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\addtocartrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\controller\\chitietsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:controller\\chitietsanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\dtos\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:dtos\\sanphamdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.NguoiDung.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.SanPham.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.DonHang.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.Topping.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.LuongDuong.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.Size.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\donhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\giamgium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\giamgium.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\giohangtopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\giohangtopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\danhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\danhmuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\models\\coffeeappdb6context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:models\\coffeeappdb6context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\nau_coffee_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:nau_coffee_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Models\\Topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Models\\SanPhamChiTiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Models\\ChiTietDonHangTopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Models\\ChiTietDonHang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Models\\ChiNhanh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Models\\BanTin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dong trieu\\Documents\\Zalo Received Files\\NguoiDungController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|d:\\nau_coffee_api\\nau_coffee_api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{FA4FCAC8-1241-4589-86E6-60FCFB8C4BF7}|Nau_Coffee_API.csproj|solutionrelative:nau_coffee_api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToppingController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\ToppingController.cs",
+              "RelativeDocumentMoniker": "Controller\\ToppingController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\ToppingController.cs",
+              "RelativeToolTip": "Controller\\ToppingController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:11:53.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SanPham.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\SanPham.cs",
+              "RelativeDocumentMoniker": "Models\\SanPham.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\SanPham.cs",
+              "RelativeToolTip": "Models\\SanPham.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T09:17:44.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "Controller\\SanPhamController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\SanPhamController.cs",
+              "RelativeToolTip": "Controller\\SanPhamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:02:37.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LuongDuongController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\LuongDuongController.cs",
+              "RelativeDocumentMoniker": "Controller\\LuongDuongController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\LuongDuongController.cs",
+              "RelativeToolTip": "Controller\\LuongDuongController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:56:30.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NguoiDungController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\NguoiDungController.cs",
+              "RelativeDocumentMoniker": "Controller\\NguoiDungController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\NguoiDungController.cs",
+              "RelativeToolTip": "Controller\\NguoiDungController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:12:02.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SanPhamChiTiet.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\SanPhamChiTiet.cs",
+              "RelativeDocumentMoniker": "Models\\SanPhamChiTiet.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\SanPhamChiTiet.cs",
+              "RelativeToolTip": "Models\\SanPhamChiTiet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T14:00:23.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\GioHangController.cs",
+              "RelativeDocumentMoniker": "Controller\\GioHangController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\GioHangController.cs",
+              "RelativeToolTip": "Controller\\GioHangController.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAUwOsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T09:53:39.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Services\\EmailService.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Services\\EmailService.cs",
+              "RelativeToolTip": "Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T15:44:00.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SizeController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\SizeController.cs",
+              "RelativeDocumentMoniker": "Controller\\SizeController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\SizeController.cs",
+              "RelativeToolTip": "Controller\\SizeController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:58:25.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PayPalService.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Services\\PayPalService.cs",
+              "RelativeDocumentMoniker": "Services\\PayPalService.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Services\\PayPalService.cs",
+              "RelativeToolTip": "Services\\PayPalService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T02:06:49.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Services\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "Services\\EmailSettings.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Services\\EmailSettings.cs",
+              "RelativeToolTip": "Services\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T15:45:07.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonHangService.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Services\\DonHangService.cs",
+              "RelativeDocumentMoniker": "Services\\DonHangService.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Services\\DonHangService.cs",
+              "RelativeToolTip": "Services\\DonHangService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T10:55:19.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T15:33:09.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChiNhanhController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\ChiNhanhController.cs",
+              "RelativeDocumentMoniker": "Controller\\ChiNhanhController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\ChiNhanhController.cs",
+              "RelativeToolTip": "Controller\\ChiNhanhController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T03:45:33.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\PaymentController.cs",
+              "RelativeDocumentMoniker": "Controller\\PaymentController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\PaymentController.cs",
+              "RelativeToolTip": "Controller\\PaymentController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAcwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T03:55:34.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "dbo.NguoiDung.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb/True/SqlTable/dbo.NguoiDung.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb/True/SqlTable/dbo.NguoiDung.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-16T12:35:28.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "dbo.SanPham.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb/True/SqlTable/dbo.SanPham.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb/True/SqlTable/dbo.SanPham.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-16T12:45:06.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DanhMucController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\DanhMucController.cs",
+              "RelativeDocumentMoniker": "Controller\\DanhMucController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\DanhMucController.cs",
+              "RelativeToolTip": "Controller\\DanhMucController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:50:47.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BanTinController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\BanTinController.cs",
+              "RelativeDocumentMoniker": "Controller\\BanTinController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\BanTinController.cs",
+              "RelativeToolTip": "Controller\\BanTinController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAUwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-20T16:25:14.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "dbo.Size.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.Size.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.Size.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T17:36:10.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "dbo.LuongDuong.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.LuongDuong.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.LuongDuong.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T17:36:17.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "dbo.Topping.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.Topping.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.Topping.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T17:36:26.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "dbo.NguoiDung.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.NguoiDung.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.NguoiDung.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T17:37:39.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "dbo.GioHang.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.GioHang.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.GioHang.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T17:35:42.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\DonHangController.cs",
+              "RelativeDocumentMoniker": "Controller\\DonHangController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\DonHangController.cs",
+              "RelativeToolTip": "Controller\\DonHangController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAADwv1QAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T07:11:54.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "dbo.SanPham.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.SanPham.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.SanPham.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-09T16:59:19.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LuongDuong.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\LuongDuong.cs",
+              "RelativeDocumentMoniker": "Models\\LuongDuong.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\LuongDuong.cs",
+              "RelativeToolTip": "Models\\LuongDuong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:23.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NguoiDung.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\NguoiDung.cs",
+              "RelativeDocumentMoniker": "Models\\NguoiDung.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\NguoiDung.cs",
+              "RelativeToolTip": "Models\\NguoiDung.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:03:54.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Size.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\Size.cs",
+              "RelativeDocumentMoniker": "Models\\Size.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\Size.cs",
+              "RelativeToolTip": "Models\\Size.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T14:00:08.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ThongBao.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\ThongBao.cs",
+              "RelativeDocumentMoniker": "Models\\ThongBao.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\ThongBao.cs",
+              "RelativeToolTip": "Models\\ThongBao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:19.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Topping.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\Topping.cs",
+              "RelativeDocumentMoniker": "Models\\Topping.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\Topping.cs",
+              "RelativeToolTip": "Models\\Topping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T14:00:00.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "dbo.ChiNhanh.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.ChiNhanh.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb7/True/SqlTable/dbo.ChiNhanh.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-23T16:15:10.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Nau_Coffee_API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-08T14:31:23.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChiNhanh.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\ChiNhanh.cs",
+              "RelativeDocumentMoniker": "Models\\ChiNhanh.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\ChiNhanh.cs",
+              "RelativeToolTip": "Models\\ChiNhanh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:27.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AddFileUploadOperationFilter.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Swagger\\AddFileUploadOperationFilter.cs",
+              "RelativeDocumentMoniker": "Swagger\\AddFileUploadOperationFilter.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Swagger\\AddFileUploadOperationFilter.cs",
+              "RelativeToolTip": "Swagger\\AddFileUploadOperationFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:40:50.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Nau_Coffee_API.http",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Nau_Coffee_API.http",
+              "RelativeDocumentMoniker": "Nau_Coffee_API.http",
+              "ToolTip": "D:\\Nau_Coffee_API\\Nau_Coffee_API.http",
+              "RelativeToolTip": "Nau_Coffee_API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-15T08:58:31.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\Nau_Coffee_API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-08T15:35:22.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DonHangDTO.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\DonHangDTO.cs",
+              "RelativeDocumentMoniker": "Models\\DonHangDTO.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\DonHangDTO.cs",
+              "RelativeToolTip": "Models\\DonHangDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T11:05:31.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "dbo.ChiNhanh.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.ChiNhanh.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.ChiNhanh.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-22T18:53:53.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "dbo.BanTin.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.BanTin.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.BanTin.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-22T18:52:31.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietDonHang.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:26.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ChiTietDonHangTopping.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\ChiTietDonHangTopping.cs",
+              "RelativeDocumentMoniker": "Models\\ChiTietDonHangTopping.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\ChiTietDonHangTopping.cs",
+              "RelativeToolTip": "Models\\ChiTietDonHangTopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T10:52:53.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BanTin.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\BanTin.cs",
+              "RelativeDocumentMoniker": "Models\\BanTin.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\BanTin.cs",
+              "RelativeToolTip": "Models\\BanTin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:27.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SanPhamDetailDto.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\SanPhamDetailDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\SanPhamDetailDto.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\SanPhamDetailDto.cs",
+              "RelativeToolTip": "Dtos\\SanPhamDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T19:19:46.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GioHangCreateDto.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\GioHangCreateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\GioHangCreateDto.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\GioHangCreateDto.cs",
+              "RelativeToolTip": "Dtos\\GioHangCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T09:53:24.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DonHangCheckoutDTO.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\DonHangCheckoutDTO.cs",
+              "RelativeDocumentMoniker": "Dtos\\DonHangCheckoutDTO.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\DonHangCheckoutDTO.cs",
+              "RelativeToolTip": "Dtos\\DonHangCheckoutDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T10:54:32.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ChiTietSanPhamCreateDto.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\ChiTietSanPhamCreateDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\ChiTietSanPhamCreateDto.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\ChiTietSanPhamCreateDto.cs",
+              "RelativeToolTip": "Dtos\\ChiTietSanPhamCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T09:47:15.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "AddToCartRequest.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\AddToCartRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\AddToCartRequest.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\AddToCartRequest.cs",
+              "RelativeToolTip": "Dtos\\AddToCartRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:37:43.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AddToCartDto.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\AddToCartDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\AddToCartDto.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\AddToCartDto.cs",
+              "RelativeToolTip": "Dtos\\AddToCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T17:48:40.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ChiTietSanPhamController.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Controller\\ChiTietSanPhamController.cs",
+              "RelativeDocumentMoniker": "Controller\\ChiTietSanPhamController.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Controller\\ChiTietSanPhamController.cs",
+              "RelativeToolTip": "Controller\\ChiTietSanPhamController.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAADwv6IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T17:05:12.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SanPhamDto.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Dtos\\SanPhamDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\SanPhamDto.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Dtos\\SanPhamDto.cs",
+              "RelativeToolTip": "Dtos\\SanPhamDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T09:20:05.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "dbo.NguoiDung [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.NguoiDung.sql",
+              "ToolTip": "dbo.NguoiDung [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-21T12:40:31.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "dbo.SanPham.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.SanPham.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.SanPham.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-20T17:04:05.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "dbo.DonHang.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.DonHang.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.DonHang.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-20T03:22:30.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "dbo.Topping.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.Topping.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.Topping.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-20T02:42:59.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "dbo.LuongDuong.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.LuongDuong.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.LuongDuong.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-20T02:48:01.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "dbo.Size.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.Size.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/LAPTOP_EQ0I61SI/CoffeeAppDb6/True/SqlTable/dbo.Size.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-07-20T02:42:39.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "Models\\GioHang.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\GioHang.cs",
+              "RelativeToolTip": "Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T17:47:11.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "DonHang.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\DonHang.cs",
+              "RelativeDocumentMoniker": "Models\\DonHang.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\DonHang.cs",
+              "RelativeToolTip": "Models\\DonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T13:59:58.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "GiamGium.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\GiamGium.cs",
+              "RelativeDocumentMoniker": "Models\\GiamGium.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\GiamGium.cs",
+              "RelativeToolTip": "Models\\GiamGium.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T08:47:24.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "GioHangTopping.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\GioHangTopping.cs",
+              "RelativeDocumentMoniker": "Models\\GioHangTopping.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\GioHangTopping.cs",
+              "RelativeToolTip": "Models\\GioHangTopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:17:22.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DanhMuc.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\DanhMuc.cs",
+              "RelativeDocumentMoniker": "Models\\DanhMuc.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\DanhMuc.cs",
+              "RelativeToolTip": "Models\\DanhMuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T09:17:49.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CoffeeAppDb6Context.cs",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Models\\CoffeeAppDb6Context.cs",
+              "RelativeDocumentMoniker": "Models\\CoffeeAppDb6Context.cs",
+              "ToolTip": "D:\\Nau_Coffee_API\\Models\\CoffeeAppDb6Context.cs",
+              "RelativeToolTip": "Models\\CoffeeAppDb6Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T09:00:11.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Nau_Coffee_API.csproj",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Nau_Coffee_API.csproj",
+              "RelativeDocumentMoniker": "Nau_Coffee_API.csproj",
+              "ToolTip": "D:\\Nau_Coffee_API\\Nau_Coffee_API.csproj",
+              "RelativeToolTip": "Nau_Coffee_API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-09T12:21:14.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Topping.cs",
+              "DocumentMoniker": "D:\\Models\\Topping.cs",
+              "RelativeDocumentMoniker": "..\\Models\\Topping.cs",
+              "ToolTip": "D:\\Models\\Topping.cs",
+              "RelativeToolTip": "..\\Models\\Topping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:33:33.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SanPhamChiTiet.cs",
+              "DocumentMoniker": "D:\\Models\\SanPhamChiTiet.cs",
+              "RelativeDocumentMoniker": "..\\Models\\SanPhamChiTiet.cs",
+              "ToolTip": "D:\\Models\\SanPhamChiTiet.cs",
+              "RelativeToolTip": "..\\Models\\SanPhamChiTiet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:32:39.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ChiTietDonHangTopping.cs",
+              "DocumentMoniker": "D:\\Models\\ChiTietDonHangTopping.cs",
+              "RelativeDocumentMoniker": "..\\Models\\ChiTietDonHangTopping.cs",
+              "ToolTip": "D:\\Models\\ChiTietDonHangTopping.cs",
+              "RelativeToolTip": "..\\Models\\ChiTietDonHangTopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:30:18.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ChiTietDonHang.cs",
+              "DocumentMoniker": "D:\\Models\\ChiTietDonHang.cs",
+              "RelativeDocumentMoniker": "..\\Models\\ChiTietDonHang.cs",
+              "ToolTip": "D:\\Models\\ChiTietDonHang.cs",
+              "RelativeToolTip": "..\\Models\\ChiTietDonHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:29:52.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ChiNhanh.cs",
+              "DocumentMoniker": "D:\\Models\\ChiNhanh.cs",
+              "RelativeDocumentMoniker": "..\\Models\\ChiNhanh.cs",
+              "ToolTip": "D:\\Models\\ChiNhanh.cs",
+              "RelativeToolTip": "..\\Models\\ChiNhanh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:29:00.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "BanTin.cs",
+              "DocumentMoniker": "D:\\Models\\BanTin.cs",
+              "RelativeDocumentMoniker": "..\\Models\\BanTin.cs",
+              "ToolTip": "D:\\Models\\BanTin.cs",
+              "RelativeToolTip": "..\\Models\\BanTin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T06:28:47.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAKkUAAAAAAAAAAAwwMgUAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-07-09T12:54:56.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "NguoiDungController.cs",
+              "DocumentMoniker": "C:\\Users\\dong trieu\\Documents\\Zalo Received Files\\NguoiDungController.cs",
+              "ToolTip": "C:\\Users\\dong trieu\\Documents\\Zalo Received Files\\NguoiDungController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:18:02.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Nau_Coffee_API",
+              "DocumentMoniker": "D:\\Nau_Coffee_API\\Nau_Coffee_API.csproj",
+              "RelativeDocumentMoniker": "Nau_Coffee_API.csproj",
+              "ToolTip": "D:\\Nau_Coffee_API\\Nau_Coffee_API.csproj",
+              "RelativeToolTip": "Nau_Coffee_API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-10T14:47:25.76Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

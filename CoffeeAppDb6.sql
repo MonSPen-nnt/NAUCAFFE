@@ -1,0 +1,129 @@
+
+CREATE DATABASE CoffeeAppDb6;
+GO
+
+USE CoffeeAppDb6;
+GO
+
+CREATE TABLE BanTin (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TieuDe NVARCHAR(255),
+    NoiDung NVARCHAR(MAX),
+    NgayTao DATETIME DEFAULT GETDATE(),
+    HinhAnh NVARCHAR(MAX)
+);
+
+CREATE TABLE ChiNhanh (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenChiNhanh NVARCHAR(100),
+    DiaChi NVARCHAR(255),
+    KinhDo FLOAT,
+    ViDo FLOAT
+);
+
+CREATE TABLE DanhMuc (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenDanhMuc NVARCHAR(100)
+);
+
+CREATE TABLE SanPham (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenSanPham NVARCHAR(100),
+    MoTa NVARCHAR(MAX),
+    HinhAnh NVARCHAR(MAX),
+    DanhMucId INT FOREIGN KEY REFERENCES DanhMuc(Id)
+);
+
+CREATE TABLE LuongDuong (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenLuongDuong NVARCHAR(50)
+);
+
+CREATE TABLE Size (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenSize NVARCHAR(50),
+    GiaCoBan FLOAT
+);
+
+CREATE TABLE Topping (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenTopping NVARCHAR(100),
+    Gia DECIMAL(18,2)
+);
+
+CREATE TABLE SanPhamChiTiet (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    SanPhamId INT FOREIGN KEY REFERENCES SanPham(Id),
+    SizeId INT FOREIGN KEY REFERENCES Size(Id),
+    ToppingId INT FOREIGN KEY REFERENCES Topping(Id),
+    LuongDuongId INT FOREIGN KEY REFERENCES LuongDuong(Id),
+    Gia DECIMAL(18,2)
+);
+
+CREATE TABLE NguoiDung (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    HoTen NVARCHAR(100),
+    Email NVARCHAR(100),
+    MatKhau NVARCHAR(100),
+    SoDienThoai NVARCHAR(20),
+    VaiTro NVARCHAR(50),
+    NgayTao DATETIME DEFAULT GETDATE(),
+    HinhAnh NVARCHAR(MAX)
+);
+
+CREATE TABLE DonHang (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    NguoiDungId INT FOREIGN KEY REFERENCES NguoiDung(Id),
+    NgayDat DATETIME DEFAULT GETDATE(),
+    TrangThai NVARCHAR(50),
+    TongTien DECIMAL(18,2),
+    DiaChiGiaoHang NVARCHAR(255),
+    PhuongThucThanhToan NVARCHAR(100),
+    GhiChu NVARCHAR(500)
+);
+
+CREATE TABLE ChiTietDonHang (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    DonHangId INT FOREIGN KEY REFERENCES DonHang(Id),
+    SanPhamChiTietId INT FOREIGN KEY REFERENCES SanPhamChiTiet(Id),
+    SoLuong INT,
+    DonGia DECIMAL(18,2)
+);
+
+CREATE TABLE ChiTietDonHangTopping (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    ChiTietDonHangId INT FOREIGN KEY REFERENCES ChiTietDonHang(Id),
+    ToppingId INT FOREIGN KEY REFERENCES Topping(Id)
+);
+
+CREATE TABLE GioHang (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    NguoiDungId INT FOREIGN KEY REFERENCES NguoiDung(Id),
+    SanPhamChiTietId INT FOREIGN KEY REFERENCES SanPhamChiTiet(Id),
+    SoLuong INT,
+    SanPhamId INT FOREIGN KEY REFERENCES SanPham(Id),
+    SizeId INT FOREIGN KEY REFERENCES Size(Id),
+    LuongDuongId INT FOREIGN KEY REFERENCES LuongDuong(Id)
+);
+
+CREATE TABLE GioHangTopping (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    GioHangId INT FOREIGN KEY REFERENCES GioHang(Id),
+    ToppingId INT FOREIGN KEY REFERENCES Topping(Id)
+);
+
+CREATE TABLE ThongBao (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    NguoiDungId INT FOREIGN KEY REFERENCES NguoiDung(Id),
+    NoiDung NVARCHAR(MAX),
+    NgayTao DATETIME DEFAULT GETDATE()
+);
+
+CREATE TABLE GiamGium (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    TenGiamGia NVARCHAR(100),
+    PhanTramGiam INT,
+    NgayBatDau DATETIME,
+    NgayKetThuc DATETIME,
+    SanPhamId INT FOREIGN KEY REFERENCES SanPham(Id)
+);

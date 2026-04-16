@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Nau_Coffee_API.props" />
+</Project>

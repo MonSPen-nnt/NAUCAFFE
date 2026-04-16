@@ -1,0 +1,89 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\01400ad3-dd79-4aff-bca9-f5cf2fabca99.jpg",
+      "PackagePath": "staticwebassets\\avatars\\01400ad3-dd79-4aff-bca9-f5cf2fabca99.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\1f97d1c3-6ca7-48a3-afc8-9c3c376fefd9.jpg",
+      "PackagePath": "staticwebassets\\avatars\\1f97d1c3-6ca7-48a3-afc8-9c3c376fefd9.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\261d636e-1307-442f-8682-5b3c504a71a6.png",
+      "PackagePath": "staticwebassets\\avatars\\261d636e-1307-442f-8682-5b3c504a71a6.png"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\26a7ca7b-5d66-4135-af1d-242fd1945dc5.jpg",
+      "PackagePath": "staticwebassets\\avatars\\26a7ca7b-5d66-4135-af1d-242fd1945dc5.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\811c48a6-02bb-42e0-866c-5829d74a5533.jpg",
+      "PackagePath": "staticwebassets\\avatars\\811c48a6-02bb-42e0-866c-5829d74a5533.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\92e9ff9e-360b-489b-b962-6d13154a7b94.jpg",
+      "PackagePath": "staticwebassets\\avatars\\92e9ff9e-360b-489b-b962-6d13154a7b94.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\95324f4d-36de-4ab7-bcaa-bb499b65f235.jpg",
+      "PackagePath": "staticwebassets\\avatars\\95324f4d-36de-4ab7-bcaa-bb499b65f235.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\a3fd9ab0-bb91-4289-9c4a-b9eb37f71d5b.jpg",
+      "PackagePath": "staticwebassets\\avatars\\a3fd9ab0-bb91-4289-9c4a-b9eb37f71d5b.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\a8704cdb-b4d3-421b-a3c3-995e39ebb0b3.jpg",
+      "PackagePath": "staticwebassets\\avatars\\a8704cdb-b4d3-421b-a3c3-995e39ebb0b3.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\abd2486d-228a-41cb-9acf-e7fefc02e9a6.jpg",
+      "PackagePath": "staticwebassets\\avatars\\abd2486d-228a-41cb-9acf-e7fefc02e9a6.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\afe5242e-b78c-4786-8fa6-d6a49f8d0ef3.jpg",
+      "PackagePath": "staticwebassets\\avatars\\afe5242e-b78c-4786-8fa6-d6a49f8d0ef3.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\b744e03e-8d52-4a3a-b5e7-a7ebcd308818.jpg",
+      "PackagePath": "staticwebassets\\avatars\\b744e03e-8d52-4a3a-b5e7-a7ebcd308818.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\d0fe1e55-3730-4f6f-98af-72429df12730.jpg",
+      "PackagePath": "staticwebassets\\avatars\\d0fe1e55-3730-4f6f-98af-72429df12730.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\f7431d63-b250-452d-920e-4d8053353e62.jpg",
+      "PackagePath": "staticwebassets\\avatars\\f7431d63-b250-452d-920e-4d8053353e62.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\fbb2c176-654e-4e3c-adbb-df2eee35c070.jpg",
+      "PackagePath": "staticwebassets\\avatars\\fbb2c176-654e-4e3c-adbb-df2eee35c070.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\fc80fd0e-dc51-43ce-a41d-68488a48c60c.jpg",
+      "PackagePath": "staticwebassets\\avatars\\fc80fd0e-dc51-43ce-a41d-68488a48c60c.jpg"
+    },
+    {
+      "Id": "D:\\Nau_Coffee_API\\wwwroot\\avatars\\fd68d4e4-e5e5-4c78-8203-da1fefb6a2f1.jpg",
+      "PackagePath": "staticwebassets\\avatars\\fd68d4e4-e5e5-4c78-8203-da1fefb6a2f1.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Nau_Coffee_API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Nau_Coffee_API.props",
+      "PackagePath": "build\\Nau_Coffee_API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Nau_Coffee_API.props",
+      "PackagePath": "buildMultiTargeting\\Nau_Coffee_API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Nau_Coffee_API.props",
+      "PackagePath": "buildTransitive\\Nau_Coffee_API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
